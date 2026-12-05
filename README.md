@@ -1,13 +1,14 @@
 # 🌌 NEXUS: The Sentient Galaxy
 
+### ▶️ Play now: **[playpath.sjapathway.com](https://playpath.sjapathway.com)**
+
 > An AI-driven open-world space RPG where every alien is alive, every planet is unique, and the galaxy keeps moving without you.
 
 Built for the **web**: a **Three.js + TypeScript** game client and a **Cloudflare Workers** backend. It runs in any modern browser with no install or plugin. Powered by Claude, procedural simulation, and a community of open-source creators.
 
-### ▶️ Play now: **[playpath.sjapathway.com](https://playpath.sjapathway.com)**
 Hosted under **[PlayPath by SJA Pathway](#-about-playpath)** — a free, open game development platform.
 
-[![Kanban Board](https://img.shields.io/badge/Kanban-100%20issues%20across%2010%20epics-0e1116?style=for-the-badge&logo=github)](https://github.com/SJA-Pathway/PlayPath/issues) [![Project Board](https://img.shields.io/badge/Project-Board-1d76db?style=for-the-badge&logo=github)](https://github.com/orgs/SJA-Pathway/projects/2) [![Three.js](https://img.shields.io/badge/Three.js-WebGL-049ef4?style=for-the-badge&logo=threedotjs)](https://threejs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Vite-3178c6?style=for-the-badge&logo=typescript)](https://vitejs.dev/) [![License](https://img.shields.io/badge/License-Open%20Source-0e8a16?style=for-the-badge)](#)
+[![Kanban Board](https://img.shields.io/badge/Kanban-100%20issues%20across%2010%20epics-0e1116?style=for-the-badge&logo=github)](https://github.com/SJA-Pathway/PlayPath/issues) [![Project Board](https://img.shields.io/badge/Project-Board-1d76db?style=for-the-badge&logo=github)](https://github.com/orgs/SJA-Pathway/projects/2) [![Three.js](https://img.shields.io/badge/Three.js-WebGL-049ef4?style=for-the-badge&logo=threedotjs)](https://threejs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-Vite-3178c6?style=for-the-badge&logo=typescript)](https://vitejs.dev/) [![License: MIT](https://img.shields.io/badge/License-MIT-0e8a16?style=for-the-badge)](LICENSE)
 
 📋 **Track development:** [Kanban Board (Issues view)](https://github.com/SJA-Pathway/PlayPath/issues) · [Project Board (Kanban columns)](https://github.com/orgs/SJA-Pathway/projects/2) · [All Epics](https://github.com/SJA-Pathway/PlayPath/labels)
 
@@ -155,7 +156,7 @@ Handy while developing: the running game is exposed as `window.nexus` in the bro
 ## 🧠 Contribution Guidelines
 - 🌱 Beginners with some experience in JavaScript/TypeScript or Three.js are welcome.
 - 🧩 Pick an issue tagged with an `epic:*` label that interests you, comment to claim it, and open a PR.
-- 💬 Communicate via our Discord or GitHub discussions.
+- 💬 Ask questions and discuss ideas in [GitHub issues](https://github.com/SJA-Pathway/PlayPath/issues).
 - 🔍 Put code in the matching `src/` module (see *Project layout*) and assets in `public/assets/{models,textures,audio}` (glTF, KTX2, OGG). Run `npm run typecheck` before opening a PR.
 
 ---
@@ -198,8 +199,8 @@ NEXUS development is structured as **10 epics, 100 issues**. Phases are guidance
 
 **PlayPath** is the open-source game development platform by **SJA Pathway** that hosts NEXUS and other community games. It's designed for developers, artists, and enthusiasts to collaborate on creative games — powered by **web technologies** (Three.js, TypeScript, WebGL) and free cloud tools. Anyone can contribute, learn, and build playable games for free.
 
-### Other PlayPath Projects
-Each project lives under `projects/<project-name>` within the same repository and ships as a browser game.
+### Planned PlayPath Projects
+NEXUS is the first project. These are proposed next; none has started yet. Each will live under `projects/<project-name>` in this repository and ship as a browser game.
 
 - 🏎️ **RaceArena** – 2D/3D racing game with multiple tracks and vehicles
 - 🧩 **PuzzleBox** – Logic and puzzle-solving game with levels
