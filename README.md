@@ -1,6 +1,6 @@
 # 🌌 NEXUS: The Sentient Galaxy
 
-### ▶️ Play now: **[playpath.sjapathway.com](https://playpath.sjapathway.com)**
+### ▶️ Live: **[playpath.sjapathway.com](https://playpath.sjapathway.com)** · play NEXUS at **[playpath.sjapathway.com/play](https://playpath.sjapathway.com/play/)**
 
 > An AI-driven open-world space RPG where every alien is alive, every planet is unique, and the galaxy keeps moving without you.
 
@@ -32,7 +32,7 @@ NEXUS pushes AI integration further than anything in the genre. A galaxy where:
 
 ## 🕹️ Playable Build (v0.2)
 
-**Live:** https://playpath.sjapathway.com · **Source:** [`projects/nexus-sentient-galaxy/`](projects/nexus-sentient-galaxy/)
+**Play:** https://playpath.sjapathway.com/play/ · **Source:** [`projects/nexus-sentient-galaxy/`](projects/nexus-sentient-galaxy/)
 
 This is a real game project, not a mock-up. It has a typed TypeScript codebase, a Vite build, custom GLSL shaders, and a server on Cloudflare's edge. Here is what you can do today:
 
@@ -113,7 +113,8 @@ NEXUS moved from Unity to a **browser-native stack**. The client is static files
 ### Project layout
 ```
 projects/nexus-sentient-galaxy/
-├── index.html              # HUD + panel markup
+├── index.html              # HUD + panel markup (the game, served at /play/)
+├── landing/                # landing page served at /
 ├── src/
 │   ├── main.ts             # entry (WebGL 2 check → Game)
 │   ├── game.ts             # orchestrator: modes, spawning, docking, landing, FTL, death
@@ -144,7 +145,7 @@ cd PlayPath/projects/nexus-sentient-galaxy
 npm install
 npm run build && npx wrangler dev   # full game + multiplayer + API on http://localhost:8787
 # or, for fast UI/graphics iteration with hot reload (solo, offline NPCs):
-npm run dev                         # http://localhost:5173
+npm run dev                         # http://localhost:5173/play/
 ```
 
 No API keys are required. The aliens use the built-in dialogue data. (Optional: to try Claude-powered aliens locally, put `ANTHROPIC_API_KEY=...` in a git-ignored `.dev.vars`.)
@@ -156,13 +157,16 @@ Handy while developing: the running game is exposed as `window.nexus` in the bro
 ## 🧠 Contribution Guidelines
 - 🌱 Beginners with some experience in JavaScript/TypeScript or Three.js are welcome.
 - 🧩 Pick an issue tagged with an `epic:*` label that interests you, comment to claim it, and open a PR.
-- 💬 Ask questions and discuss ideas in [GitHub issues](https://github.com/SJA-Pathway/PlayPath/issues).
+- 💬 Ask questions on [Discord](https://discord.gg/N2hvaYvQDS) (100+ members) or in [GitHub issues](https://github.com/SJA-Pathway/PlayPath/issues), and follow the [WhatsApp channel](https://whatsapp.com/channel/0029Vb6wksoL7UVaeAyIRA1N) (1,000+) for new tasks.
+- 🎯 This track is aimed at people with **2–3 years** of game, Three.js or TypeScript experience. **If you have strong projects, 1 year works too.** Contributing is free and open to everyone.
+- 🏆 **Monthly challenge:** make **50 meaningful commits in a month** (features, fixes, tests or docs, not padding) and you'll receive a **certificate of appreciation**, plus a feature on SJA Pathway's LinkedIn and website. This is separate from the internship certificate and reference letter that come with the paid internship plans.
 - 🔍 Put code in the matching `src/` module (see *Project layout*) and assets in `public/assets/{models,textures,audio}` (glTF, KTX2, OGG). Run `npm run typecheck` before opening a PR.
 
 ---
 
 ## ☁️ Deployment
-- **Production:** https://playpath.sjapathway.com is the Cloudflare Worker `sja-playpath`. It serves the Vite build from `dist/`, and `/api/*` is handled by `worker/index.ts`.
+- **Production:** https://playpath.sjapathway.com is the Cloudflare Worker `sja-playpath`. It serves the landing page (`landing/`) at `/`, the game (Vite build, `base: '/play/'`) at `/play/`, and `/api/*` is handled by `worker/index.ts`.
+- **Landing page and design:** `landing/` shares the SJA Pathway open-source look with [Cairn](https://webpath.sjapathway.com), [AIPath](https://aipath.sjapathway.com) and [Lifeloop](https://apppath.sjapathway.com): warm paper neutrals, the SJA Pathway gold accent, Fraunces and Instrument Sans, light and dark mode with a toggle, a drifting starfield hero and scroll reveals that respect `prefers-reduced-motion`. `npm run build` builds the game into `dist/play` and then copies `landing/` into `dist`.
 - **Deploy:** run `npm run deploy` from `projects/nexus-sentient-galaxy/` (Node 22+, `wrangler login`). `npm run deploy:dev` deploys `sja-playpath-dev` on workers.dev without touching the custom domain.
 - **No secrets needed.** The game runs fully without an API key. Optional: `npx wrangler secret put ANTHROPIC_API_KEY` switches aliens to Claude (`GET /api/health` then reports `"npc": true`).
 - **Multiplayer** needs no extra setup: the `SystemRoom` Durable Object is declared in `wrangler.toml` (SQLite-backed, works on the free plan).
