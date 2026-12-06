@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.2.0",
   "type": "module",
-  "description": "NEXUS: The Sentient Galaxy — browser space RPG (Three.js + TypeScript + Cloudflare Workers)",
+  "description": "NEXUS: The Sentient Galaxy \u2014 browser space RPG (Three.js + TypeScript + Cloudflare Workers)",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && tsc --noEmit -p worker && vite build",
+    "build": "tsc --noEmit && tsc --noEmit -p worker && node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && vite build && node scripts/build-site.mjs",
     "preview": "wrangler dev",
     "typecheck": "tsc --noEmit && tsc --noEmit -p worker",
     "deploy": "npm run build && wrangler deploy",

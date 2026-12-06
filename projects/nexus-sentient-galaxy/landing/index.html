@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlayPath by SJA Pathway · Build NEXUS, an open-source browser game</title>
+  <meta name="description" content="PlayPath is SJA Pathway's free, open-source game studio. Play NEXUS, an AI-driven space RPG built with Three.js and TypeScript, then pick a task and help build it.">
+  <meta property="og:title" content="PlayPath by SJA Pathway: build a living galaxy in your browser">
+  <meta property="og:description" content="Play NEXUS, an open-source AI space RPG. 100 issues across 10 epics, from good first issues to AI game systems.">
+  <meta property="og:url" content="https://playpath.sjapathway.com">
+  <meta property="og:image" content="https://playpath.sjapathway.com/img/flight1.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13120f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("sja-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/" aria-label="PlayPath by SJA Pathway, home">
+        <span class="logo-chip"><img src="/sja-pathway-logo.png" alt="SJA Pathway" width="480" height="394"></span>
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-name">PlayPath</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#game">The game</a>
+        <a href="#backlog">Backlog</a>
+        <a href="#start">Contribute</a>
+        <a href="https://github.com/orgs/SJA-Pathway/projects/2" rel="noopener">Kanban ↗</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn primary hide-sm" href="/play/">Play NEXUS</a>
+        <button class="icon-btn" id="theme" type="button" aria-label="Switch colour theme">
+          <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero sky space">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="pill reveal"><span class="dot" aria-hidden="true"></span>Free · open source · game dev track</p>
+          <h1 class="display reveal">Build a living galaxy, <em>in your browser.</em></h1>
+          <p class="lede reveal">PlayPath is SJA Pathway's open-source game studio. Its first game, <b>NEXUS</b>, is an AI-driven space RPG built with Three.js and TypeScript on Cloudflare Workers. Play it right now, then help build what comes next.</p>
+          <div class="cta reveal">
+            <a class="btn primary big" href="/play/">Play NEXUS <span aria-hidden="true">🚀</span></a>
+            <a class="btn big" href="https://github.com/orgs/SJA-Pathway/projects/2" rel="noopener">Pick a task</a>
+          </div>
+          <dl class="stats reveal">
+            <div><dt>Star systems</dt><dd>48</dd></div>
+            <div><dt>Open issues</dt><dd>100</dd></div>
+            <div><dt>Epics</dt><dd>10</dd></div>
+            <div><dt>Install</dt><dd>None</dd></div>
+          </dl>
+        </div>
+        <div class="screen-wrap reveal" id="tilt">
+          <div class="window">
+            <div class="window-bar"><span></span><span></span><span></span><b>playpath.sjapathway.com/play</b></div>
+            <img src="/img/flight1.jpg" alt="NEXUS gameplay: your ship near a green planet and an orbital station inside a nebula" width="1440" height="900">
+          </div>
+          <span class="live">● live multiplayer</span>
+          <span class="float-tag ft1">🪐 shader-rendered worlds</span>
+          <span class="float-tag ft2">🤖 utility-AI pilots</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="game" class="band">
+      <div class="wrap">
+        <p class="kicker reveal">Inside NEXUS</p>
+        <h2 class="display reveal">Six pillars, all playable today.</h2>
+        <p class="sub reveal">This isn't a mock-up. Everything below already runs in the build, and every pillar has an epic on the board for what comes next.</p>
+        <div class="features">
+          <article class="feature reveal"><span class="feat-ico">🪐</span><h3>Explore</h3><p>48 seeded star systems on jump lanes, GPU-shaded planets in seven biomes, asteroid belts and FTL jumps.</p></article>
+          <article class="feature reveal"><span class="feat-ico">🛸</span><h3>Fight</h3><p>Newtonian flight, pulse lasers with heat, homing missiles and five hull types.</p></article>
+          <article class="feature reveal"><span class="feat-ico">🧠</span><h3>Talk</h3><p>Every planet has an alien with a temperament who remembers you, trades, tips bounties and gossips about you.</p></article>
+          <article class="feature reveal"><span class="feat-ico">🦎</span><h3>Land and tame</h3><p>Land on rocky worlds with live ecosystems where species evolve between your visits.</p></article>
+          <article class="feature reveal"><span class="feat-ico">🎭</span><h3>Game Master</h3><p>A tension-curve director that escalates raids or sends relief, and a Codex that writes your story.</p></article>
+          <article class="feature reveal"><span class="feat-ico">🌐</span><h3>Play together</h3><p>Live multiplayer rooms per star system over WebSockets, with system chat.</p></article>
+        </div>
+        <div class="gallery">
+          <figure class="shot reveal"><img src="/img/flight1.jpg" alt="Flying near a planet and station in NEXUS" loading="lazy" width="1440" height="900"><figcaption>Flight, with the Codex chronicle on the right</figcaption></figure>
+          <figure class="shot reveal"><img src="/img/map.jpg" alt="The NEXUS galaxy map with star systems and jump lanes" loading="lazy" width="1440" height="900"><figcaption>The galaxy map: jump lanes and pirate-held systems</figcaption></figure>
+        </div>
+        <ul class="stack reveal" aria-label="Tech stack">
+          <li>Three.js · WebGL 2</li><li>TypeScript</li><li>Vite</li><li>GLSL shaders</li><li>Cloudflare Workers</li><li>Durable Objects</li><li>Web Audio</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="backlog" class="band tinted">
+      <div class="topo" aria-hidden="true"></div>
+      <div class="wrap rel">
+        <p class="kicker reveal">The backlog</p>
+        <h2 class="display reveal">100 issues across 10 epics.</h2>
+        <p class="sub reveal">Pick the part of the game you care about most. New here? Start with a good first issue.</p>
+        <div class="lanes">
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22" rel="noopener"><span class="lane-ico">🌱</span><b>Good first issues</b><span>Your first PR starts here</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Agalaxy-gen" rel="noopener"><span class="lane-ico">🪐</span><b>Galaxy generation</b><span>Planets, biomes, AI lore</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aship-combat" rel="noopener"><span class="lane-ico">🛸</span><b>Ship combat</b><span>Weapons, enemy AI, boarding</span></a>
+          <a class="lane lane-ai reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aai-npc" rel="noopener"><span class="lane-ico">🧠</span><b>AI NPCs</b><span>LLM aliens with memory</span></a>
+          <a class="lane lane-ai reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aai-gm" rel="noopener"><span class="lane-ico">🎭</span><b>AI Game Master</b><span>Quests, events, the Codex</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aecosystem-ml" rel="noopener"><span class="lane-ico">🦎</span><b>Ecosystem ML</b><span>Wildlife that learns and evolves</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Amultiplayer" rel="noopener"><span class="lane-ico">🌐</span><b>Multiplayer</b><span>Guilds, economy, voice</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aui-ux" rel="noopener"><span class="lane-ico">🎛️</span><b>UI and UX</b><span>HUD, star map, accessibility</span></a>
+          <a class="lane reveal" href="https://github.com/SJA-Pathway/PlayPath/issues?q=is%3Aissue+is%3Aopen+label%3Aepic%3Aaudio" rel="noopener"><span class="lane-ico">🎵</span><b>Audio</b><span>Adaptive music and voices</span></a>
+          <a class="lane reveal" href="https://github.com/orgs/SJA-Pathway/projects/2" rel="noopener"><span class="lane-ico">📋</span><b>Kanban board</b><span>See every epic at once</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="challenge reveal">
+          <div>
+            <p class="kicker light">This month's challenge</p>
+            <h2 class="display">50 meaningful commits. <em>Get recognised.</em></h2>
+            <p>Make 50 meaningful commits this month and you'll get a <strong>certificate of appreciation</strong>, plus a feature on SJA Pathway's LinkedIn and website. Meaningful means real work: features, fixes, tests and docs. This is separate from the internship certificate and reference letter that come with the paid internship plans.</p>
+          </div>
+          <div class="counter" aria-hidden="true"><span id="count">0</span><small>commits</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="band">
+      <div class="wrap two">
+        <div>
+          <p class="kicker reveal">Contribute</p>
+          <h2 class="display reveal">Your first PR, in five steps.</h2>
+          <ol class="steps">
+            <li class="reveal"><b>Play the game</b> for five minutes so you know what you're building.</li>
+            <li class="reveal"><b>Pick an issue</b> with an <code>epic:*</code> label and comment to claim it.</li>
+            <li class="reveal"><b>Fork and branch</b>, then put your code in the matching <code>src/</code> module.</li>
+            <li class="reveal"><b>Run <code>npm run typecheck</code></b> before you push.</li>
+            <li class="reveal"><b>Open a PR against <code>dev</code></b>, tag the maintainer, and say hello on Discord.</li>
+          </ol>
+          <p class="note reveal">Contributing is completely free and open to everyone. This track is aimed at people with 2–3 years of game, Three.js or TypeScript experience. If you have strong projects, 1 year works too.</p>
+        </div>
+        <div class="reveal">
+          <h3 class="display small-h">Run it locally</h3>
+          <div class="code">
+            <div class="code-bar"><span></span><span></span><span></span><button type="button" class="copy" data-copy="#local">Copy</button></div>
+<pre id="local"><code>git clone https://github.com/SJA-Pathway/PlayPath.git
+cd PlayPath/projects/nexus-sentient-galaxy
+npm install
+npm run dev      # game at http://localhost:5173/play/
+# full game + multiplayer + API:
+npm run build &amp;&amp; npx wrangler dev</code></pre>
+          </div>
+          <p class="note reveal" style="margin-top:18px">No API keys needed. The aliens use a built-in dialogue engine, and adding an Anthropic key switches them to Claude.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <p class="kicker reveal">Community</p>
+        <h2 class="display reveal">Stuck? Ask the people building it.</h2>
+        <div class="community">
+          <a class="card link-card reveal" href="https://discord.gg/N2hvaYvQDS" rel="noopener">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.3 18.3 0 0 0-5.5 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1L17.9 21a19.8 19.8 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6zM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>
+            <h3 class="display">Discord</h3><p>100+ members. Questions, pairing and PR help.</p><span class="go">Join the server →</span>
+          </a>
+          <a class="card link-card reveal" href="https://whatsapp.com/channel/0029Vb6wksoL7UVaeAyIRA1N" rel="noopener">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+            <h3 class="display">WhatsApp channel</h3><p>1,000+ followers. New tasks and announcements.</p><span class="go">Follow the channel →</span>
+          </a>
+          <a class="card link-card reveal" href="https://github.com/SJA-Pathway/PlayPath" rel="noopener">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            <h3 class="display">GitHub</h3><p>The code, the issues and every PR so far.</p><span class="go">Open the repo →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot-wrap">
+    <div class="wrap">
+      <p class="display foot-line">Learn game dev by shipping one. <em>In the open.</em></p>
+      <div class="foot">
+        <span>PlayPath is an <a href="https://sjapathway.com/open-source">SJA Pathway open-source</a> project · MIT licence</span>
+        <span><a href="https://github.com/SJA-Pathway">All repos</a> · <a href="https://webpath.sjapathway.com">Cairn</a> · <a href="https://aipath.sjapathway.com">AIPath</a> · <a href="https://apppath.sjapathway.com">Lifeloop</a> · <a href="mailto:info@sjapathway.com">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/ui.js" defer></script>
+</body>
+</html>
